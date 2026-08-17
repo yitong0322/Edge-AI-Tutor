@@ -1,3 +1,5 @@
+
+
 # Edge AI Tutoring System on Raspberry Pi 5
 
 A fully offline, voice-interactive AI tutoring system running entirely on a Raspberry Pi 5 — no cloud, no internet required.
@@ -87,7 +89,8 @@ edge-ai-tutor/
 │
 ├── models/                   # Model weights — not tracked by git (see .gitignore)
 │   ├── whisper-base/         # Download separately; see Getting Started
-│   └── en_US-lessac-low.onnx
+│   ├── en_US-lessac-low.onnx
+│   └── en_US-lessac-low.onnx.json
 │
 └── data/                     # Place your PDF files here
 ```
